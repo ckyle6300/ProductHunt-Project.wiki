@@ -34,7 +34,7 @@
 * Sequelize `belongsToMany` `Users` through `ProductLikes` association
 * Sequelize `hasMany` `ProductPhotos` 
 
-## ProductMakers
+## ProductCreators
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
