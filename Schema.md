@@ -34,19 +34,6 @@
 * Sequelize `belongsToMany` `Users` through `ProductLikes` association
 * Sequelize `hasMany` `ProductPhotos` 
 
-## ProductPhotos
-
-| column name    | data type | details               |
-|----------------|-----------|-----------------------|
-| id             | integer   | primary key, not null |
-| productId      | integer   | not null              |
-| productPicture | url       |                       |
-| createdAt      | datetime  | not null              |
-| updatedAt      | datetime  | not null              |
-
-* `productId` references `Products` table
-* Sequelize `belongsTo` `Products` association 
-
 ## ProductMakers
 
 | column name | data type | details               |
