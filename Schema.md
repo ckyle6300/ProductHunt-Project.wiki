@@ -5,10 +5,9 @@
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | primary key, not null |
-| fullName       | varchar   | not null              |
+| username       | varchar   | not null              |
 | picture        | url       |                       |
 | email          | email     | unique, not null      |
-| biography      | text      |                       |
 | hashedPassword | varchar   | not null              |
 | createdAt      | datetime  | not null              |
 | updatedAt      | datetime  | not null              |
